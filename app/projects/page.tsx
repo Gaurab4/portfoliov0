@@ -5,6 +5,18 @@ import { useState } from "react";
 
 const projectsData = [
   {
+    id: "readmestudio",
+    title: "README Studio",
+    description: "AI-powered GitHub profile README generator with themed vibes",
+    tags: ["React", "Django", "Gemini API", "Tailwind CSS", "Framer Motion"],
+    fullDescription:
+      "A web app that generates personality-driven GitHub profile READMEs from a public username and a chosen theme. Users enter their GitHub handle, pick a vibe (Hacker, Startup Founder, Marvel, Anime, F1 Driver, or Professional), and get editable markdown with live preview. Built with a React frontend and a stateless Django REST API powered by Google Gemini.",
+    previewUrl: "https://readme-studio-seven.vercel.app/",
+    color: "#14b8a6",
+    githubUrl: "https://github.com/Gaurab4/readme-studio",
+    liveUrl: "https://readme-studio-seven.vercel.app/",
+  },
+  {
     id: "tripmate",
     title: "TripMate AI",
     description: "AI-powered travel planner with personalized itineraries",
